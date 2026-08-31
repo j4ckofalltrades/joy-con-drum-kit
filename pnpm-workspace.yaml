@@ -1,0 +1,11 @@
+allowBuilds:
+  '@parcel/watcher': set this to true or false
+  '@swc/core': set this to true or false
+  lmdb: set this to true or false
+  msgpackr-extract: set this to true or false
+overrides:
+  minimatch: '^10.2.3'
+  picomatch: '^2.3.2'
+  brace-expansion: '^5.0.9'
+  flatted: '^3.4.2'
+  yaml: '^2.8.3'

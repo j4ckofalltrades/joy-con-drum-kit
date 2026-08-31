@@ -27,12 +27,6 @@
     "ajv": "6.14.0",
     "js-yaml": "4.1.1"
   },
-  "pnpm": {
-    "overrides": {
-      "minimatch": "^10.2.3",
-      "picomatch": "^2.3.2"
-    }
-  },
   "prettier": {
     "printWidth": 120,
     "semi": false,
