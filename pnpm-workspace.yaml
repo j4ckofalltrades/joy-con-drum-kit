@@ -1,0 +1,16 @@
+overrides:
+  micromatch@<4.0.8: ^4.0.8
+  braces@<3.0.3: ^3.0.3
+  ajv: 6.14.0
+  minimatch: ^10.2.3
+  picomatch: ^2.3.2
+  brace-expansion: ^5.0.9
+  flatted: ^3.4.2
+  yaml: ^2.8.3
+  browserslist: ^4.28.7
+
+allowBuilds:
+  '@parcel/watcher': true
+  '@swc/core': true
+  lmdb: true
+  msgpackr-extract: true
